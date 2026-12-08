@@ -1,9 +1,10 @@
-
-
 <!-- ========================================================= -->
 <!-- CYIPHERIUMNEXUS — NEURAL PULSE LATTICE PROFILE BANNER      -->
 <!-- Save the SVG at assets/neural-pulse-lattice.svg            -->
 <!-- ========================================================= --> 
+<!-- ========================================================= -->
+<!-- PROFILE HEADER — BANNER & IDENTITY TAGLINE                 -->
+<!-- ========================================================= -->
 
 <p align="center">
   <img
@@ -13,124 +14,97 @@
   />
 </p>
 
-<p align="center">
-  <i>Exploring systems, analyzing vulnerabilities, developing solutions, and understanding the technology behind it all.</i>
-</p>
+<!-- ===================================================== -->
+<!--               GITHUB STATISTICS DASHBOARD             -->
+<!-- ===================================================== -->
+
+<table align="center" width="100%">
+  <tr>
+    <!-- TOP LEFT: GITHUB STATISTICS -->
+    <td align="center" width="50%">
+      <img
+        src="https://github-statspro.vercel.app/api/stats/CypheriumNexus?theme=github_dark"
+        width="100%"
+        alt="GitHub Statistics"
+      />
+    </td>
+    <!-- TOP RIGHT: LANGUAGE DISTRIBUTION -->
+    <td align="center" width="50%">
+      <img
+        src="https://github-statspro.vercel.app/api/languages/CypheriumNexus?theme=github_dark&layout=compact"
+        width="100%"
+        alt="Programming Language Distribution"
+      />
+    </td>
+  </tr>
+  <tr>
+    <!-- BOTTOM LEFT: CONTRIBUTION STREAK -->
+    <td align="center" width="50%">
+      <img
+        src="https://github-statspro.vercel.app/api/streak/CypheriumNexus?theme=github_dark"
+        width="100%"
+        alt="GitHub Contribution Streak"
+      />
+    </td>
+    <!-- BOTTOM RIGHT: ACTIVITY -->
+    <td align="center" width="50%">
+      <img
+        src="https://github-statspro.vercel.app/api/activity/CypheriumNexus?theme=github_dark"
+        width="100%"
+        alt="GitHub Activity"
+      />
+    </td>
+  </tr>
+</table>
 
 ---
 
-<details>
-<summary><strong> transmission</strong></summary>
+<!-- ===================================================== -->
+<!-- SECTION 04 - TECHNOLOGY STACK                         -->
+<!-- TECHNOLOGY ICONS GROUPED BY FUNCTIONAL CATEGORY       -->
+<!-- ===================================================== -->
 
-<br>
-
-I'm Brian Lorick, an aspiring cybersecurity and information technology professional pursuing an Associate of Applied Science in Computer Technology at Tri-County Technical College, with an emphasis in Cybersecurity and Digital Forensics. My interests include security operations, threat intelligence, OSINT, digital investigations, network analysis, Linux administration, programming, and database development.
-
-I enjoy learning by building, testing, documenting, and investigating. This profile documents academic work, hands-on labs, technical experiments, and open-source projects as I continue developing practical skills.
-
-</details>
-
-<details>
-<summary><strong> nodes (currently active)</strong></summary>
-
-<br>
-
-- `n01` · **Cybersecurity & Threat Intelligence** — Security fundamentals, threat research, reconnaissance, and defensive security practices.
-- `n02` · **Digital Forensics** — Evidence acquisition, forensic examination, investigation workflows, Autopsy, and FTK Imager.
-- `n03` · **Network Security & Analysis** — TCP/IP, IPv4, packet analysis, Wireshark, network troubleshooting, and security concepts.
-- `n04` · **Linux & Systems** — Linux administration, command-line workflows, Bash, Windows, and virtualization.
-- `n05` · **Programming & Automation** — C, HTML, CSS, TypeScript, SQL, Batch, Bash, and PowerShell.
-- `n06` · **Database Development** — MySQL, MariaDB, relational design, normalization, SQL scripts, and ER diagrams.
-- `n07` · **Current Academic Focus** — A.A.S. Computer Technology; Cybersecurity & Digital Forensics emphasis; expected Spring 2027.
-
-</details>
-
-<details>
-<summary><strong> toolkit</strong></summary>
-
-<br>
-
+<!-- STACK CATEGORY — PROGRAMMING & DEVELOPMENT -->
+<h3 align="center">Programming Languages & Development</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,html,css,ts,python,bash,powershell,mysql,linux,kali,windows,github,git,arduino,raspberrypi" alt="Technology stack" />
+  <img src="https://skillicons.dev/icons?i=c,py,html,css,ts,bash,powershell,md,tailwind" alt="Programming and development technologies"/>
 </p>
 
-**Security & forensic tools:**
-
-Wireshark · Autopsy · FTK Imager · VirtualBox · Kali Linux · VirusTotal · AbuseIPDB · URLScan.io
-
-**Development & data:**
-
-C · HTML5 · CSS3 · TypeScript · SQL · MySQL · MariaDB · XAMPP · Git · GitHub
-
-</details>
-
-<details>
-<summary><strong> education & recognition</strong></summary>
-
-<br>
-
-**Tri-County Technical College**  
-Associate of Applied Science (A.A.S.), Computer Technology  
-Cybersecurity & Digital Forensics Emphasis  
-Expected graduation: Spring 2027
-
-**Recognition & Certifications**
-
-- Phi Theta Kappa (PTK), Alpha Zeta Beta Chapter
-- National Society of Leadership and Success (NSLS)
-- arcX — Cyber Threat Intelligence 101
-
-</details>
-
-<details>
-<summary><strong> featured repositories</strong></summary>
-
-<br>
-
-| Project | Description |
-|---|---|
-| [C_progs](https://github.com/CypheriumNexus/C_progs) | C programming exercises and practice programs |
-| [forensics_labs](https://github.com/CypheriumNexus/forensics_labs) | Digital forensics labs and investigation work |
-| [raptor_flowcharts](https://github.com/CypheriumNexus/raptor_flowcharts) | Program logic, algorithm design, and flowcharts |
-
-</details>
-
-<details>
-<summary><strong> endpoints</strong></summary>
-
-<br>
-
-Replace these example destinations with your preferred public contact points:
-
-- **Portfolio:** [`example.com`](https://example.com)
-- **LinkedIn:** [`linkedin.com/in/your-profile`](https://www.linkedin.com/in/your-profile)
-- **Email:** [`you@example.com`](mailto:you@example.com)
-- **Other:** [`@your-handle`](https://example.com/your-handle)
-
-</details>
-
----
-
-<!-- <p align="center">
-  <i>Knowledge is the foundation. Curiosity is the catalyst. Execution is the difference.</i>
+<!-- STACK CATEGORY — OPERATING SYSTEMS -->
+<h3 align="center">Operating Systems & Linux Distributions</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=windows,linux,debian,ubuntu,mint,kali" alt="Operating systems and Linux distributions"/>
 </p>
 
+<!-- STACK CATEGORY — CYBERSECURITY & FORENSICS -->
+<h3 align="center">Cybersecurity & Digital Forensics</h3>
 <p align="center">
-  <sub>CypheriumNexus · Building. Learning. Securing. Improving.</sub>
+  <img src="https://skillicons.dev/icons?i=kali,linux,bash,powershell" alt="Cybersecurity and digital forensics environments"/>
 </p>
 
----
-
+<!-- STACK CATEGORY — DATABASES & DATA -->
+<h3 align="center">Databases & Data Management</h3>
 <p align="center">
-  <i>Exploring systems, analyzing vulnerabilities, developing solutions, and understanding the technology behind it all.</i>
-</p> -->
+  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL"/>
+</p>
 
+<!-- STACK CATEGORY — DEVELOPMENT PLATFORMS & EMBEDDED -->
+<h3 align="center">Development Platforms & Embedded Systems</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=github,netlify,raspberrypi,arduino,visualstudio,vscode" alt="GitHub, Netlify, Raspberry Pi and Arduino"/>
+</p>
 
+<!-- STACK CATEGORY — COMMUNICATION & COLLABORATION -->
+<h3 align="center">Communication & Collaboration</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linkedin,gmail,discord,instagram,twitter" alt="Gmail and Discord"/>
+</p>
 
 <!-- ===================================================== -->
 <!--               GITHUB STATISTICS DASHBOARD             -->
 <!-- ===================================================== -->
 
+<!-- GITHUB STATISTICS DASHBOARD — OVERVIEW & ANALYTICS       -->
 <h2 align="center">📊 GITHUB STATISTICS & ANALYTICS</h2>
 
 <p align="center">
@@ -175,39 +149,11 @@ Replace these example destinations with your preferred public contact points:
   </tr>
 </table>
 
-<!-- ===================================================== -->
-
-
----
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=github,c,html,css,mysql,ts,py,bash,powershell,md,windows,netlify,linux,debian,mint,kali,raspberrypi,arduino,gmail,discord" />
-  </a>
-</p>
-
----
-
-<!-- ===================================================== -->
-<!--                  GITHUB STAT CARDS                    -->
-<!-- ===================================================== -->
-
-<!-- Reserved space for GitHub statistic cards -->
-
-<p align="center">
-  <!-- GitHub Stats Card -->
-  <!-- Most Used Languages Card -->
-  <!-- GitHub Streak Card -->
-</p>
-
-<p align="center">
-  <!-- Contribution Graph -->
-</p>
-
 ---
 
 <!-- ===================================================== -->
 <!-- SECTION 01 - ABOUT ME                                 -->
+<!-- PROFILE INTRODUCTION, INTERESTS & CURRENT FOCUS           -->
 <!-- ===================================================== -->
 
 <details>
@@ -248,6 +194,7 @@ I enjoy exploring how systems operate, investigating technical problems, automat
 
 <!-- ===================================================== -->
 <!-- SECTION 02 - EDUCATION                                -->
+<!-- ACADEMIC BACKGROUND, COURSEWORK & CREDENTIALS             -->
 <!-- ===================================================== -->
 
 <details>
@@ -315,12 +262,14 @@ Cybersecurity & Digital Forensics Emphasis
 
 <!-- ===================================================== -->
 <!-- SECTION 03 - TECHNICAL SKILLS                         -->
+<!-- SKILLS, COMPETENCIES & TECHNICAL CAPABILITIES             -->
 <!-- ===================================================== -->
 
 <details>
 <summary><b>03 — TECHNICAL SKILLS & COMPETENCIES</b></summary>
 
 <details>
+<!-- TECHNICAL SKILLS SUBSECTION — PROGRAMMING & DEVELOPMENT -->
 <summary><b>⌨️ Programming & Software Development</b></summary>
 
 | Technology | Skills & Applications |
@@ -338,6 +287,7 @@ Cybersecurity & Digital Forensics Emphasis
 </details>
 
 <details>
+<!-- TECHNICAL SKILLS SUBSECTION — SECURITY & FORENSICS       -->
 <summary><b>🛡️ Cybersecurity & Digital Forensics</b></summary>
 
 | Technology | Skills & Applications |
@@ -356,6 +306,7 @@ Cybersecurity & Digital Forensics Emphasis
 </details>
 
 <details>
+<!-- TECHNICAL SKILLS SUBSECTION — NETWORKING                 -->
 <summary><b>🌐 Networking & Network Administration</b></summary>
 
 - TCP/IP and IPv4
@@ -374,6 +325,7 @@ Cybersecurity & Digital Forensics Emphasis
 </details>
 
 <details>
+<!-- TECHNICAL SKILLS SUBSECTION — OPERATING SYSTEMS          -->
 <summary><b>🐧 Operating Systems & Virtualization</b></summary>
 
 - Linux System Administration
@@ -392,6 +344,7 @@ Cybersecurity & Digital Forensics Emphasis
 </details>
 
 <details>
+<!-- TECHNICAL SKILLS SUBSECTION — DATABASES & DATA           -->
 <summary><b>🗄️ Database Management & Data</b></summary>
 
 - MySQL
@@ -409,6 +362,7 @@ Cybersecurity & Digital Forensics Emphasis
 </details>
 
 <details>
+<!-- TECHNICAL SKILLS SUBSECTION — DEVELOPMENT TOOLS          -->
 <summary><b>🔧 Development Tools & Technical Utilities</b></summary>
 
 - Git and GitHub
@@ -431,35 +385,42 @@ Cybersecurity & Digital Forensics Emphasis
 
 <!-- ===================================================== -->
 <!-- SECTION 04 - TECHNOLOGY STACK                         -->
+<!-- TECHNOLOGY ICONS GROUPED BY FUNCTIONAL CATEGORY            -->
 <!-- ===================================================== -->
 <details>
 <summary><b>04 — TECHNOLOGY STACK & TOOLS</b></summary>
 
+<!-- STACK CATEGORY — PROGRAMMING & DEVELOPMENT              -->
 <h3 align="center">Programming Languages & Development</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,py,html,css,ts,bash,powershell,md,tailwind" alt="Programming and development technologies"/>
 </p>
 
+<!-- STACK CATEGORY — OPERATING SYSTEMS                       -->
 <h3 align="center">Operating Systems & Linux Distributions</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=windows,linux,debian,ubuntu,mint,kali" alt="Operating systems and Linux distributions"/>
 </p>
 
+<!-- STACK CATEGORY — CYBERSECURITY & FORENSICS               -->
 <h3 align="center">Cybersecurity & Digital Forensics</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=kali,linux,bash,powershell" alt="Cybersecurity and digital forensics environments"/>
 </p>
 
+<!-- STACK CATEGORY — DATABASES & DATA                        -->
 <h3 align="center">Databases & Data Management</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL"/>
 </p>
 
+<!-- STACK CATEGORY — DEVELOPMENT PLATFORMS & EMBEDDED        -->
 <h3 align="center">Development Platforms & Embedded Systems</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=github,netlify,raspberrypi,arduino,visualstudio,vscode" alt="GitHub, Netlify, Raspberry Pi and Arduino"/>
 </p>
 
+<!-- STACK CATEGORY — COMMUNICATION & COLLABORATION           -->
 <h3 align="center">Communication & Collaboration</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linkedin,gmail,discord,instagram,twitter" alt="Gmail and Discord"/>
@@ -473,11 +434,13 @@ Cybersecurity & Digital Forensics Emphasis
 
 <!-- ===================================================== -->
 <!-- SECTION 05 - FEATURED PROJECTS                        -->
+<!-- PROJECT PORTFOLIO ORGANIZED BY TECHNICAL DOMAIN            -->
 <!-- ===================================================== -->
 
 <details>
 <summary><b>05 — FEATURED PROJECTS & REPOSITORIES</b></summary>
 
+<!-- PROJECT CATEGORY — CYBERSECURITY & NETWORK SECURITY      -->
 ### Cybersecurity & Network Security
 
 <details>
@@ -494,6 +457,7 @@ Cybersecurity & Digital Forensics Emphasis
 
 </details>
 
+<!-- PROJECT CATEGORY — DIGITAL FORENSICS                     -->
 ### Digital Forensics
 
 <details>
@@ -513,6 +477,7 @@ Cybersecurity & Digital Forensics Emphasis
 
 </details>
 
+<!-- PROJECT CATEGORY — PROGRAMMING & DEVELOPMENT             -->
 ### Programming & Development
 
 <details>
@@ -527,6 +492,7 @@ Cybersecurity & Digital Forensics Emphasis
 
 </details>
 
+<!-- PROJECT CATEGORY — DATABASE DEVELOPMENT                 -->
 ### Database Development
 
 <details>
@@ -548,6 +514,7 @@ Cybersecurity & Digital Forensics Emphasis
 
 </details>
 
+<!-- PROJECT CATEGORY — OTHER TECHNICAL PROJECTS              -->
 ### Other Technical Projects
 
 <details>
@@ -568,11 +535,13 @@ Cybersecurity & Digital Forensics Emphasis
 
 <!-- ===================================================== -->
 <!-- SECTION 06 - GITHUB ACTIVITY                          -->
+<!-- GITHUB PROFILE METRICS, STREAK & CONTRIBUTION VISUALS     -->
 <!-- ===================================================== -->
 
 <details>
 <summary><b>06 — GITHUB STATISTICS & CONTRIBUTION ACTIVITY</b></summary>
 
+<!-- ACTIVITY PANEL — ACCOUNT & LANGUAGE STATISTICS           -->
 ### GitHub Overview
 
 <p align="center">
@@ -580,12 +549,14 @@ Cybersecurity & Digital Forensics Emphasis
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NoLabelSecurity&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
+<!-- ACTIVITY PANEL — CONTRIBUTION STREAK                     -->
 ### Contribution Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=NoLabelSecurity&theme=tokyonight&hide_border=true" width="75%"/>
 </p>
 
+<!-- ACTIVITY PANEL — CONTRIBUTION GRAPH                      -->
 ### Contribution Graph
 
 <p align="center">
@@ -598,11 +569,13 @@ Cybersecurity & Digital Forensics Emphasis
 
 <!-- ===================================================== -->
 <!-- SECTION 07 - CONNECT                                  -->
+<!-- PROFESSIONAL PROFILE LINKS & CONTACT INFORMATION          -->
 <!-- ===================================================== -->
 
 <details>
 <summary><b>07 — PROFESSIONAL LINKS & CONTACT</b></summary>
 
+<!-- CONTACT PANEL — SOCIAL & PROFESSIONAL LINKS              -->
 ### Connect With Me
 
 <p align="center">
@@ -617,6 +590,7 @@ Cybersecurity & Digital Forensics Emphasis
   </a>
 </p>
 
+<!-- CONTACT PANEL — PROFESSIONAL INTEREST AREAS              -->
 ### Professional Interests
 
 - Cybersecurity
@@ -634,6 +608,7 @@ Cybersecurity & Digital Forensics Emphasis
 
 <!-- ===================================================== -->
 <!--                     FOOTER                            -->
+<!-- CLOSING STATEMENT, BRAND SIGN-OFF & VISITOR MESSAGE       -->
 <!-- ===================================================== -->
 
 <p align="center">
